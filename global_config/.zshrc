@@ -9,12 +9,11 @@ export ZSH=$HOME/.oh-my-zsh
 # See https://github.com/robbyrussell/oh-my-zsh/wiki/Themes
 
 if [ -n "$SSH_CLIENT" ] || [ -n "$SSH_TTY" ]; then
-  ZSH_THEME="my-fino"
+  ZSH_THEME="fino-time"
 # many other tests omitted
 else
   ZSH_THEME="dotfiles"
 fi
-
 
 # Uncomment the following line to use case-sensitive completion.
 # CASE_SENSITIVE="true"
@@ -59,7 +58,7 @@ export ZSH_CUSTOM="$DOTFILES/custom"
 # Custom plugins may be added to ~/.oh-my-zsh/custom/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(gitfast command-not-found sudo python git-prompt npm dotenv docker)
+# plugins=(gitfast command-not-found sudo git-prompt dotenv docker)
 
 # User configuration
 
@@ -90,4 +89,3 @@ source $ZSH_CUSTOM/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 # Source all external alias files
 for file in $HOME/.private_aliases/**/*.zsh; do source $file; done
 
-eval "$(uv generate-shell-completion bash)"
