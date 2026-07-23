@@ -12,7 +12,7 @@ if [ -n "$SSH_CLIENT" ] || [ -n "$SSH_TTY" ]; then
   ZSH_THEME="fino-time"
 # many other tests omitted
 else
-  ZSH_THEME="dotfiles"
+  ZSH_THEME="clean"
 fi
 
 # Uncomment the following line to use case-sensitive completion.
