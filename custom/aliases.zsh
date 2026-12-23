@@ -44,7 +44,7 @@ alias gstshu="git stash -u"
 alias gcheckoutlaststash='git checkout $(git stash list | grep -P -o "(?<=WIP on )(.*)(?=:)" -m 1)'
 alias newbranch="git checkout master && git pull origin master && git checkout -b "
 alias lastcommithash="git log -n 1 | head -n 1 | sed -e 's/^commit //'"
-alias squash="git commit --squash $(lastcommithash)"
+alias squash='git commit --squash "$(git log -n 1 | head -n 1 | sed -e "s/^commit //")"'
 function grih() {
     git rebase -i HEAD~$1
 }
