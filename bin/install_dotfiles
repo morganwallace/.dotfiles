@@ -30,10 +30,9 @@ main() {
 
   if ! command -v zsh >/dev/null 2>&1; then
     printf "${YELLOW}Zsh is not installed!${NORMAL} Please install zsh first!\n"
-    if ! command -v apt-get >/dev/null 2>&1; then
+    if command -v apt-get >/dev/null 2>&1; then
       sudo apt-get install zsh
-    fi
-    if ! command -v brew >/dev/null 2>&1; then
+    elif command -v brew >/dev/null 2>&1; then
       brew install zsh
     fi
     if ! command -v zsh >/dev/null 2>&1; then
@@ -151,7 +150,7 @@ main() {
   ln -sf "$DOTFILES/global_config/.vimrc" ~/.vimrc
 
   # Symlink my global gitignore file
-  ln -sf "$DOTFILES/.gitignore-global" $HOME/.gitignore-global
+  ln -sf "$DOTFILES/global_config/.gitignore_global" $HOME/.gitignore-global
 
   # Symlink my global gitconfig file
   ln -sf "$DOTFILES/global_config/.gitconfig" $HOME/.gitconfig

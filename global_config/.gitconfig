@@ -2,3 +2,5 @@
 	name = Morgan Wallace
 	email = morgan.m.wallace@gmail.com
 	github = morganwallace
+[core]
+	excludesfile = ~/.gitignore-global
