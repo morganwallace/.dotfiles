@@ -58,7 +58,7 @@ export ZSH_CUSTOM="$DOTFILES/custom"
 # Custom plugins may be added to ~/.oh-my-zsh/custom/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-# plugins=(gitfast command-not-found sudo git-prompt dotenv docker)
+plugins=(gitfast command-not-found sudo git-prompt dotenv docker)
 
 # User configuration
 
@@ -88,4 +88,3 @@ source $ZSH_CUSTOM/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
 # Source all external alias files
 for file in $HOME/.private_aliases/**/*.zsh; do source $file; done
-

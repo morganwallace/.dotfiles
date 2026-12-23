@@ -205,9 +205,4 @@ function makealias () {
 alias dotact='. /Users/morgan/.pyenv/versions/3.8.0/envs/dotfiles_env/bin/activate'
 alias actdot="dotact"
 alias zrc="code $DOTFILES/global_config/.zshrc"
-alias rsdash='launchctl'
-alias rsdash='launchctl stop com.morgan.hermes.dashboard && launchctl start com.morgan.hermes.dashboard'
-alias getprofiles='(cd /Users/morgan/.hermes/profiles && ls -d */ | sed 's/.$//')'
-alias kb_unblock_all='hermes kanban --board packstudio list --status blocked | grep -E "t_.*" | cut -d " " -f2 | xargs hermes kanban --board packstudio unblock'
-alias isetup='source ~/.hermes/packstudio-context/agent_start.sh && setup'
-alias q='hermes -z'
+
